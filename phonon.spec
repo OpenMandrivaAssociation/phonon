@@ -3,11 +3,11 @@
 Summary:	Plasma Multimedia Framework
 Name:		phonon
 Version:	4.12.0
-Release:	2
+Release:	3
 Epoch:		2
 License:	LGPLv2+
 Group:		Graphical desktop/KDE
-Url:		https://phonon.kde.org/
+Url:		https://userbase.kde.org/Phonon
 Source0:	http://download.kde.org/stable/phonon/%{version}/%{name}-%{version}.tar.xz
 BuildRequires:	imagemagick
 BuildRequires:	qmake5
